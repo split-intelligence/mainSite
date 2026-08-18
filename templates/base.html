@@ -1,0 +1,273 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- title -->
+    <title>Split Intelligence</title>
+        <!-- fav icon -->
+    <link rel="icon" href="{% static 'assets/images/logo/split-fav-icon.png' %}">
+    <meta name="keywords" content="consulting, digital consultancy, split intelligence, shop, ecommerce, digital agency, finance, consult agency" />
+    <meta name="description" content="Split Intelligence - Consulting, Digital Consultancy, Shop, Ecommerce, Digital Agency, Finance, Consult Agency">
+
+        <!-- flaticon -->
+    <link rel="stylesheet" href="{% static 'assets/webfonts/flaticon/flaticon.css' %}">       
+        <!-- font icon -->
+    <link rel="stylesheet" href="{% static 'assets/css/all.min.css' %}">
+    <link rel="stylesheet" href="{% static 'assets/css/fontawesome.min.css' %}">
+        <!-- bootstrap css -->
+    <link rel="stylesheet" href="{% static 'assets/vendors/css/bootstrap.min.css' %}">  
+        <!-- animate css -->
+    <link rel="stylesheet" href="{% static 'assets/animate/css/aos.css' %}"> 
+        <!-- slick slider  -->
+    <link rel="stylesheet" href="{% static 'assets/slick-slider/css/slick.css' %}"> 
+        <!-- popup-video -->
+    <link rel="stylesheet" href="{% static 'assets/popup-video/css/popup.css' %}">
+        <!-- progress bar css -->
+    <link rel="stylesheet" href="{% static 'assets/progress-bar/css/jquery.lineProgressbar.css' %}">  
+        <!--  mobile menu css    -->
+    <link rel="stylesheet" href="{% static 'assets/css/menu.css' %}"> 
+        <!-- our own design  -->
+    {% block page_css %}
+    {% endblock page_css %}
+    <link rel="stylesheet" href="{% static 'assets/css/home-startup.css' %}">
+    <link rel="stylesheet" href="{% static 'assets/css/style.css' %}">  
+    <link rel="stylesheet" href="{% static 'assets/css/responsive.css' %}">
+
+</head>
+<body>
+    <!-- Start Mobile Menu Area -->
+    <div class="mobile-menu-area">
+        <!--offcanvas menu area start-->
+        <div class="off_canvars_overlay"></div>
+        <div class="offcanvas_menu">
+            <div class="offcanvas_menu_wrapper">
+                <div class="canvas_close">
+                    <a href="javascript:void(0)"><i class="far fa-times-circle"></i></a>  
+                </div>
+                <div class="mobile-logo text-center mb-30">
+                    <a href="{% url 'index' %}">
+                        <img src="{% static 'assets/images/logo/split-fav-icon.png' %}" alt="logo" style="width: 100px; height: auto;">
+                    </a>
+                </div>
+                <div id="menu" class="text-left ">
+                    <ul class="offcanvas_main_menu">
+                        <li><a class="nav-link" href="{% url 'index' %}">Home</a></li>
+                        <li><a class="nav-link" href="{% url 'about' %}">About Us</a></li>
+                        <li><a class="nav-link" href="{% url 'services' %}">Services</a></li>
+                        <li><a class="nav-link" href="{% url 'training' %}">Training</a></li>
+                        <li><a class="nav-link" href="{% url 'blog' %}">Blog</a></li>
+                        <li><a class="nav-link" href="{% url 'contact' %}">Contact Us</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!--offcanvas menu area end-->
+    <!-- header area start -->
+    <div class="header-area"> 
+        <header>
+            <!-- top header start-->
+            <div class="top-header top-header-style-1">
+                <div class="container">
+                    <div class="top-header-inner d-flex flex-wrap align-items-center justify-content-between">
+                        <div class="logo logo-style-3">
+                            <a href="home-marketing.html">
+                                <img src="{% static 'assets/images/logo/split-logo.png' %}" alt="logo here" class="img-fluid" style="width: 150px; height: auto;">
+                            </a>
+                        </div>
+                        <div class="header-section d-flex flex-wrap align-items-center justify-content-between">
+                            <div class="header-contact d-flex align-items-center mb-2 mb-xl-0">
+                                <ul>
+                                    <li><a href="mailto:info@splitintelligence.com.ng"><i class="flaticon-email pr-10"></i>info@splitintelligence.com.ng</a></li>
+                                </ul>
+                            </div>
+                            <div class="social-icon social-icon-1 header-socials float-end pl-20">
+                                <ul>
+                                    <li><a href="#"><i class="fab fa-facebook-f"></i></a></li>
+                                    <li><a href="#"><i class="fab fa-twitter"></i></a></li>
+                                    <li><a href="#"><i class="fab fa-instagram-square"></i></a></li>
+                                    <li><a href="#"><i class="fab fa-linkedin-in"></i></a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- main menu start -->
+            <div class="main-menu-area" id="myHeader"> 
+                <div class="container">
+                    <div class="main-menu-inner pos-relative">
+                        <div class="logo logo-style-1">
+                            <a href="home-marketing.html"><img src="{% static 'assets/images/logo/split-logo.png' %}" alt="logo here" class="img-fluid" style="width: 150px; height: auto;"></a>
+                        </div>
+                        <div class="main-menu text-center">	
+                            <ul class="nav-links">
+                                <li  style="padding: 5px;"><a class="nav-link" href="{% url 'index' %}">Home</a></li>
+                                <li  style="padding: 5px;"><a class="nav-link" href="{% url 'about' %}">About Us</a></li>
+                                <li  style="padding: 5px;"><a class="nav-link" href="{% url 'services' %}">Services</a></li>
+                                <li  style="padding: 5px;"><a class="nav-link" href="{% url 'training' %}">Training</a></li>
+                                <li  style="padding: 5px;"><a class="nav-link" href="{% url 'blog' %}">Blog</a></li>
+                                <li  style="padding: 5px;"><a class="nav-link" href="{% url 'contact' %}">Contact Us</a></li>
+                            </ul>
+                        </div>
+                        <div class="main-menu-section">
+                            <a href="{% url 'contact' %}" class="b-primary btn-style-1">Free Consulting <i class="fas fa-long-arrow-alt-right"></i></a>
+                        </div>
+                        <div class="canvas_open">
+                            <a href="javascript:void(0)">
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                            </a>
+                        </div>
+                        
+                    </div>
+                </div>
+            </div>
+        </header>
+    </div>
+    <!-- header area Ends -->
+
+    {% block content %}
+    {% endblock content %}
+
+
+    <!-- footer section start -->
+    <div class="footer-section footer-section-style-1">
+        <div class="container">
+            <div class="row justify-content-between pb-40">
+                <div class="col-xl-3 col-lg-4 col-md-5 col-sm-6">
+                    <div class="footer-child mb-5 mb-xl-0">
+                        <div class="footer-logo">
+                            <a href="home-startup.html">
+                                <img src="{% static 'assets/images/logo/split-logo.png' %}" alt="logo here" class="img-fluid">
+                            </a>
+                        </div>
+                        <p class="text pb-20 pt-40">We work with a passion of taking challenges and creating new ones in advertising sector.</p>
+                        <div class="social-icon footer-socials">
+                            <ul>
+                                <li><a href="#"><i class="fab fa-facebook-f"></i></a></li>
+                                <li><a href="#"><i class="fab fa-twitter"></i></a></li>
+                                <li><a href="#"><i class="fab fa-instagram-square"></i></a></li>
+                                <li><a href="#"><i class="fab fa-linkedin-in"></i></a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-xl-3 col-lg-4 col-md-5 col-sm-6 mb-4 mb-xl-0">
+                    <div class="footer-child mt-4 mt-sm-0">
+                        <h4 class="footer-tittle text-white pos-relative">Open Hours:</h4>
+                        <h5>Open Hours:</h5>
+                        <p class="pt-10">Mon – Sat: 8 am – 5 pm,<br> Sunday: Closed</p>
+                        <div class="footer-email-box pt-30">
+                            <form action="" method="post">
+                                <input type="email" placeholder="Your mail address" required>
+                                <button type="submit"><i class="fas fa-paper-plane"></i></button> 
+                            </form>
+                        </div>
+
+                    </div>
+                </div>
+                <div class="col-xl-3 col-lg-4 col-md-5 col-sm-6">
+                    <div class="footer-child mt-4 mt-lg-0">
+                        <h4 class="footer-tittle text-white pos-relative">Official info:</h4>
+                        <div class="footer-contact pb-20 pt-40">
+                            <ul>
+                                <li class="d-flex">
+                                    <!--<i class="flaticon-location-pin"></i><span class="d-block">234 Sample Ave, Sampling,<br> FL USA 2345</span>-->
+                                </li>
+                                <li><a href="tel:+1(123)456789"><i class="flaticon-phone-call"></i><span>(800) 123-6789</span></a></li>
+                                <li><a href="mailto:info@splitintelligence.com.ng"><i class="flaticon-email"></i><span>info@splitintelligence.com.ng</span></a></li>
+                            </ul>
+                        </div>
+                        
+                    </div>
+                </div>
+                <div class="col-xl-3 col-lg-4 col-md-5 col-sm-6">
+                    <div class="footer-child mt-4 mt-xl-0">
+                        <h4 class="footer-tittle text-white pos-relative">Instagram</h4>
+                        <div class="footer-thumbnail pt-40">
+                            <div class="thumb-single pos-relative">
+                                <img src="{% static 'assets/images/footer/footer-1.jpg' %}" alt="image here" class="img-fluid">
+                                <a href="home-startup.html" class="btn-link"><i class="fas fa-link"></i></a>
+                            </div>                                
+                            <div class="thumb-single pos-relative">
+                                <img src="{% static 'assets/images/footer/footer-2.jpg' %}" alt="image here" class="img-fluid">
+                                <a href="home-startup.html" class="btn-link"><i class="fas fa-link"></i></a>
+                            </div>                                
+                            <div class="thumb-single pos-relative">
+                                <img src="{% static 'assets/images/footer/footer-3.jpg' %}" alt="image here" class="img-fluid">
+                                <a href="home-startup.html" class="btn-link"><i class="fas fa-link"></i></a>
+                            </div>                                
+                            <div class="thumb-single pos-relative">
+                                <img src="{% static 'assets/images/footer/footer-4.jpg' %}" alt="image here" class="img-fluid">
+                                <a href="home-startup.html" class="btn-link"><i class="fas fa-link"></i></a>
+                            </div>                                
+                            <div class="thumb-single pos-relative">
+                                <img src="{% static 'assets/images/footer/footer-5.jpg' %}" alt="image here" class="img-fluid">
+                                <a href="home-startup.html" class="btn-link"><i class="fas fa-link"></i></a>
+                            </div>                                
+                            <div class="thumb-single pos-relative">
+                                <img src="{% static 'assets/images/footer/footer-6.jpg' %}" alt="image here" class="img-fluid">
+                                <a href="home-startup.html" class="btn-link"><i class="fas fa-link"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <div class="row justify-content-center">
+                    <div class="col-xl-6 text-center">
+                        <p>© {% now "Y" %} <span>Split Intelligence</span> All rights reserved</p>
+                            <!-- scroll to up button -->
+                        <a href="#" class="to-top"><i class="fas fa-arrow-up"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- footer section Ends -->
+       
+
+     <!-- js here-->
+	<script src="{% static 'assets/js/jquery.min.js' %}"></script>
+        <!-- bootstrap js -->
+    <script src="{% static 'assets/vendors/js/bootstrap.bundle.js' %}"></script>
+        <!-- slider js -->
+    <script src="{% static 'assets/slick-slider/js/slick.min.js' %}"></script>
+        <!-- counter up js -->
+	<script src="{% static 'assets/counter-up/js/jquery.waypoints.min.js' %}"></script>
+	<script src="{% static 'assets/counter-up/js/jquery.counterup.min.js' %}"></script>
+        <!-- popup-video js -->
+    <script src="{% static 'assets/popup-video/js/magnific-popup.js' %}"></script>
+        <!-- easy pie chart -->
+    <script src="{% static 'assets/js/easypiechart.min.js' %}"></script>    
+        <!-- animate js -->
+    <script src="{% static 'assets/animate/js/aos.js' %}"></script>
+        <!-- progress bar js -->
+    <script src="{% static 'assets/progress-bar/js/jquery.lineProgressbar.js' %}"></script>
+        <!-- typeit js -->
+    <script src="{% static 'assets/js/typeit.min.js' %}"></script>
+        <!-- mobile-menu js -->
+	<script src="{% static 'assets/js/mobile-menu.js' %}"></script>	        
+    <!-- custom js -->
+	<script src="{% static 'assets/js/main.js' %}"></script>	
+
+    <script>
+        // typeit
+        new TypeIt(".text-type", {
+        speed:200,
+        loop:true,
+        strings:['Strategy',],
+        breakLines:false,
+        }).go();    
+    </script>
+
+</body>
+
+
+</html>

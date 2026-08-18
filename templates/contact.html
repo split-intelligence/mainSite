@@ -1,0 +1,117 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block page_css %}
+    <link rel="stylesheet" href="{% static 'assets/css/contact.css' %}">
+{% endblock page_css %}
+
+{% block content %}
+    <!-- banner section start -->
+    <div class="banner-section">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-xl-6 p-0 text-center">
+                    <div class="banner-content">
+                        <h1 class="text-white">Contact Us</h1>
+                        <span>Home &#8250; Contact Us</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- banner section Ends -->
+
+    <!-- contact-section start -->
+    <div class="contact-section-1 section-padding">
+        <div class="container">
+            <div class="row justify-content-center pb-50">
+                <div class="col-xl-4 text-center">
+                    <span class="sub-heading bar">Contact Us</span>
+                    <h3>Contact Us For More Update & News</h3>      
+                </div>
+            </div>
+            <div class="row justify-content-between">
+                <div class="col-xl-7 col-lg-7 col-md-7">
+                    <div class="contact-form">
+                        <span id="warning"></span>
+                        <form action="https://ordainit.com/html/buconz/contact.html" name="contact-form" method="get">
+                            <input class="form-item m-md-0" name="full-name" type="text" placeholder="Your Full Name" required>
+                            <input class="form-item m-md-0" name="number" type="number" placeholder="Phone Number" min="0" required>
+                            <input class="form-item m-md-0" name="email-address" type="email" placeholder="Email Address" required>
+                            <input class="form-item m-md-0" name="subject" type="text" placeholder="Subject" required>
+                            <textarea name="comments" cols="30" rows="7" placeholder="Message" required></textarea>
+                            <button class="b-primary mt-30" name="submit-btn" type="submit">Send Message<i class="fas fa-long-arrow-alt-right"></i></button>
+                        </form>
+                    </div>
+                </div>
+                <div class="col-xl-4 col-lg-4 col-md-5">
+                    <div class="contact-thumb-bg mt-5 mt-lg-0" data-aos="fade-left">
+                      <div class="contact-thumb-content text-center">
+                          <div class="chat-icon"><i class="fas fa-comments"></i></div>
+                          <h4 class="text-white">Chat With Live</h4>
+                          <p class="pb-30">Consetetur sadipscing elitr, sed diam Nonumy eirmod tempor</p>
+                          <a href="contact.html" class="b-primary">Live Chat <i class="fas fa-long-arrow-alt-right"></i></a>
+                      </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- contact section Ends -->
+
+    <!-- contact section start -->
+    <div class="contact-section-2 mt-5 mt-lg-0">
+         <div class="container">
+             <div class="row">
+                <div class="col-xl-4 col-lg-4 col-md-4" data-aos="fade-left">
+                     <div class="contact-box contact-box-style text-center mb-4 mb-lg-0">
+                        <div class="contact-icon pos-relative">
+                            <i class="flaticon-location-pin"></i>
+                        </div>
+                        <div class="address pt-30">
+                             <h4>Address</h4>
+                             <p class="pt-10">Sampling, FL, USA 2345</p>
+                        </div>
+                    </div>
+                </div>               
+                <div class="col-xl-4 col-lg-4 col-md-4">
+                    <div class="contact-box contact-box-style text-center mb-4 mb-lg-0">
+                        <div class="contact-icon">
+                            <i class="flaticon-phone-call"></i>
+                        </div>
+                        <div class="address pt-30">
+                            <h4>Phone Number</h4>
+                            <p class="pt-10">(800) 123-6789</p>
+                        </div>
+                    </div>
+                </div>                
+                <div class="col-xl-4 col-lg-4 col-md-4" data-aos="fade-right">
+                    <div class="contact-box contact-box-style text-center mb-4 mb-lg-0">
+                        <div class="contact-icon">
+                            <i class="flaticon-email"></i>
+                        </div>
+                        <div class="address pt-30">
+                            <h4>Email Address</h4>
+                            <p class="pt-10">info@buconz.com</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>   
+    <!-- contact section Ends -->
+
+    <!-- our map section start -->
+    <div class="ourmap-section section-padding">
+        <div class="container-fluid">
+            <div class="row">
+                <div class="col-xl-12">
+                    <div class="map">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d296318.02928622416!2d-95.52875471193246!3d34.8591765273828!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x87b5377332f99b3b%3A0x2c47ff54e42e5468!2sChoctaw%20Nation%2C%20OK%2C%20USA!5e0!3m2!1sen!2sbd!4v1630759291417!5m2!1sen!2sbd"></iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- our map section Ends -->
+{% endblock  %}
