@@ -356,7 +356,8 @@ li {
 	2. top header
 ===============================*/
 .top-header{
-    background-color: #00265E;
+	padding: 10px 0;
+	border: 1px solid #E9E9E9;
 }
 .header-location p{
   	color: #ffffff;
@@ -704,6 +705,7 @@ li {
     border-right: 50px solid #FF6600;
     border-bottom: 50px solid #FF6600;
 }
+
 .service-box:hover{
 	background-color: #FF6600;
 }
@@ -717,16 +719,18 @@ li {
     line-height: 50px;
     display: inline-block;
 }
+.service-box:hover .service-icon,
 .service-box:hover .service-icon i{
-	color:#ffffff;
+	background-color: transparent;
+	color:#1a1a1a;
 	animation: hover-icon 1s ease-in-out;
 	animation-iteration-count: 1;
 }
 .service-box:hover h4 a{
-	color:#ffffff;
+	color:#1a1a1a;
 }
 .service-box:hover p{
-	color:#ffffff;
+	color:#1a1a1a;
 }
 .service-desc h4 a{transition: all 0.5s ease;}
 .service-desc h4{
@@ -1119,16 +1123,13 @@ li {
 }
 /*  footer-bottom*/
 .footer-bottom{
-	background-image: url('../images/footer/bottom.jpg');
-	background-repeat: no-repeat;
-	background-size: cover;
-	background-position: center;
-	padding: 15px 0;
+	padding: 25px 0;
+	border-top: 1px solid #E9E9E9;
 }
 .footer-bottom p span{
-	color:#FF5E15;
-	font-size: 18px;
+	color:#FF586C;
 	font-weight: 800;
+	font-size: 18px;
 }
 /*  scroll to up button  */
 .to-top{

@@ -12,7 +12,7 @@
             <div class="row justify-content-center">
                 <div class="col-xl-6 p-0 text-center">
                     <div class="banner-content">
-                        <h1 class="text-white">Contact Us</h1>
+                        <h1 class="text-white">Contact Split Intelligence</h1>
                         <span>Home &#8250; Contact Us</span>
                     </div>
                 </div>
@@ -21,97 +21,275 @@
     </div>
     <!-- banner section Ends -->
 
+
     <!-- contact-section start -->
     <div class="contact-section-1 section-padding">
         <div class="container">
+
             <div class="row justify-content-center pb-50">
-                <div class="col-xl-4 text-center">
-                    <span class="sub-heading bar">Contact Us</span>
-                    <h3>Contact Us For More Update & News</h3>      
+                <div class="col-xl-6 text-center">
+                    <span class="sub-heading bar">LET'S CONNECT</span>
+
+                    <h3>
+                        Tell Us What You Want to Build
+                    </h3>
+
+                    <p class="pt-10">
+                        Have an idea, a business challenge or a technology project?
+                        Tell us about it and our team will help you explore the
+                        right solution.
+                    </p>
                 </div>
             </div>
+
             <div class="row justify-content-between">
+
                 <div class="col-xl-7 col-lg-7 col-md-7">
                     <div class="contact-form">
+
                         <span id="warning"></span>
-                        <form action="https://ordainit.com/html/buconz/contact.html" name="contact-form" method="get">
-                            <input class="form-item m-md-0" name="full-name" type="text" placeholder="Your Full Name" required>
-                            <input class="form-item m-md-0" name="number" type="number" placeholder="Phone Number" min="0" required>
-                            <input class="form-item m-md-0" name="email-address" type="email" placeholder="Email Address" required>
-                            <input class="form-item m-md-0" name="subject" type="text" placeholder="Subject" required>
-                            <textarea name="comments" cols="30" rows="7" placeholder="Message" required></textarea>
-                            <button class="b-primary mt-30" name="submit-btn" type="submit">Send Message<i class="fas fa-long-arrow-alt-right"></i></button>
+
+                        <form action="#" name="contact-form" method="post">
+
+                            {% csrf_token %}
+
+                            <input
+                                class="form-item m-md-0"
+                                name="full-name"
+                                type="text"
+                                placeholder="Your Full Name"
+                                required
+                            >
+
+                            <input
+                                class="form-item m-md-0"
+                                name="number"
+                                type="tel"
+                                placeholder="Phone Number"
+                                required
+                            >
+
+                            <input
+                                class="form-item m-md-0"
+                                name="email-address"
+                                type="email"
+                                placeholder="Email Address"
+                                required
+                            >
+
+                            <select
+                                class="form-item m-md-0"
+                                name="service"
+                                required
+                            >
+                                <option value="" selected disabled>
+                                    What can we help you with?
+                                </option>
+
+                                <option value="web-development">
+                                    Website &amp; Web Development
+                                </option>
+
+                                <option value="software-development">
+                                    Custom Software Development
+                                </option>
+
+                                <option value="business-automation">
+                                    Business Automation
+                                </option>
+
+                                <option value="data-science-ai">
+                                    Data Science &amp; AI
+                                </option>
+
+                                <option value="technology-training">
+                                    Technology Training
+                                </option>
+
+                                <option value="other">
+                                    Other Technology Solution
+                                </option>
+                            </select>
+
+                            <input
+                                class="form-item m-md-0"
+                                name="subject"
+                                type="text"
+                                placeholder="Subject"
+                                required
+                            >
+
+                            <textarea
+                                name="comments"
+                                cols="30"
+                                rows="7"
+                                placeholder="Tell us about your project, idea or challenge..."
+                                required
+                            ></textarea>
+
+                            <button
+                                class="b-primary mt-30"
+                                name="submit-btn"
+                                type="submit"
+                            >
+                                Send Message
+                                <i class="fas fa-long-arrow-alt-right"></i>
+                            </button>
+
                         </form>
                     </div>
                 </div>
+
+
                 <div class="col-xl-4 col-lg-4 col-md-5">
-                    <div class="contact-thumb-bg mt-5 mt-lg-0" data-aos="fade-left">
-                      <div class="contact-thumb-content text-center">
-                          <div class="chat-icon"><i class="fas fa-comments"></i></div>
-                          <h4 class="text-white">Chat With Live</h4>
-                          <p class="pb-30">Consetetur sadipscing elitr, sed diam Nonumy eirmod tempor</p>
-                          <a href="contact.html" class="b-primary">Live Chat <i class="fas fa-long-arrow-alt-right"></i></a>
-                      </div>
+
+                    <div
+                        class="contact-thumb-bg mt-5 mt-lg-0"
+                        data-aos="fade-left"
+                    >
+                        <div class="contact-thumb-content text-center">
+
+                            <div class="chat-icon">
+                                <i class="fas fa-comments"></i>
+                            </div>
+
+                            <h4 class="text-white">
+                                Let's Talk Technology
+                            </h4>
+
+                            <p class="pb-30">
+                                From business automation to custom software,
+                                data solutions and technology training, we're
+                                ready to discuss how technology can move your
+                                ideas forward.
+                            </p>
+
+                            <a href="#contact-form" class="b-primary">
+                                Start a Conversation
+                                <i class="fas fa-long-arrow-alt-right"></i>
+                            </a>
+
+                        </div>
                     </div>
+
                 </div>
+
             </div>
         </div>
     </div>
     <!-- contact section Ends -->
+
 
     <!-- contact section start -->
     <div class="contact-section-2 mt-5 mt-lg-0">
-         <div class="container">
-             <div class="row">
-                <div class="col-xl-4 col-lg-4 col-md-4" data-aos="fade-left">
-                     <div class="contact-box contact-box-style text-center mb-4 mb-lg-0">
+        <div class="container">
+
+            <div class="row">
+
+                <div
+                    class="col-xl-4 col-lg-4 col-md-4"
+                    data-aos="fade-left"
+                >
+                    <div class="contact-box contact-box-style text-center mb-4 mb-lg-0">
+
                         <div class="contact-icon pos-relative">
                             <i class="flaticon-location-pin"></i>
                         </div>
+
                         <div class="address pt-30">
-                             <h4>Address</h4>
-                             <p class="pt-10">Sampling, FL, USA 2345</p>
+                            <h4>Location</h4>
+
+                            <p class="pt-10">
+                                Abuja, Nigeria
+                            </p>
                         </div>
+
                     </div>
-                </div>               
+                </div>
+
+
                 <div class="col-xl-4 col-lg-4 col-md-4">
+
                     <div class="contact-box contact-box-style text-center mb-4 mb-lg-0">
+
                         <div class="contact-icon">
                             <i class="flaticon-phone-call"></i>
                         </div>
+
                         <div class="address pt-30">
                             <h4>Phone Number</h4>
-                            <p class="pt-10">(800) 123-6789</p>
+
+                            <p class="pt-10">
+                                Let's connect with our team
+                            </p>
                         </div>
+
                     </div>
-                </div>                
-                <div class="col-xl-4 col-lg-4 col-md-4" data-aos="fade-right">
+
+                </div>
+
+
+                <div
+                    class="col-xl-4 col-lg-4 col-md-4"
+                    data-aos="fade-right"
+                >
+
                     <div class="contact-box contact-box-style text-center mb-4 mb-lg-0">
+
                         <div class="contact-icon">
                             <i class="flaticon-email"></i>
                         </div>
+
                         <div class="address pt-30">
                             <h4>Email Address</h4>
-                            <p class="pt-10">info@buconz.com</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>   
-    <!-- contact section Ends -->
 
-    <!-- our map section start -->
-    <div class="ourmap-section section-padding">
-        <div class="container-fluid">
-            <div class="row">
-                <div class="col-xl-12">
-                    <div class="map">
-                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d296318.02928622416!2d-95.52875471193246!3d34.8591765273828!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x87b5377332f99b3b%3A0x2c47ff54e42e5468!2sChoctaw%20Nation%2C%20OK%2C%20USA!5e0!3m2!1sen!2sbd!4v1630759291417!5m2!1sen!2sbd"></iframe>
+                            <p class="pt-10">
+                                info@splitintelligence.com.ng
+                            </p>
+                        </div>
+
                     </div>
+
                 </div>
+
             </div>
         </div>
     </div>
+    <!-- contact section Ends -->
+
+
+    <!-- our map section start -->
+    <div class="ourmap-section section-padding">
+
+        <div class="container-fluid">
+
+            <div class="row">
+
+                <div class="col-xl-12">
+
+                    <div class="map">
+
+                        <iframe
+                            src="https://www.google.com/maps?q=Abuja,Nigeria&output=embed"
+                            width="100%"
+                            height="450"
+                            style="border:0;"
+                            allowfullscreen=""
+                            loading="lazy"
+                            referrerpolicy="no-referrer-when-downgrade"
+                            title="Split Intelligence location in Abuja, Nigeria">
+                        </iframe>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
     <!-- our map section Ends -->
-{% endblock  %}
+
+{% endblock %}
+
